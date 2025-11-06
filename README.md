@@ -12,14 +12,31 @@ A powerful computer vision web application that detects text from images and tra
 - 📥 **Download Results**: Download the result image with translations
 - 📱 **Responsive Design**: Works on desktop, tablet, and mobile devices
 
-## 🚀 Technologies Used
+## 🚀 Technologies & Languages Used
 
-- **Backend**: Flask (Python)
-- **Computer Vision**: OpenCV, Tesseract OCR
-- **Translation**: Deep Translator (Google Translate API)
-- **Image Processing**: PIL (Pillow)
-- **Frontend**: HTML5, CSS3, JavaScript (ES6)
-- **Camera Access**: MediaDevices API
+### Languages
+- **Python 3.8+**: Backend application logic
+- **JavaScript (ES6)**: Frontend interactivity and camera controls
+- **HTML5**: Web page structure and templates
+- **CSS3**: Styling and responsive design
+- **Shell Script (Bash)**: Font installation automation
+
+### Frameworks & Libraries
+- **Backend**: 
+  - Flask 3.0.0 - Web framework
+  - Werkzeug 3.0.1 - WSGI utilities
+- **Computer Vision & OCR**: 
+  - OpenCV 4.8.1 - Image processing
+  - Tesseract OCR - Text detection
+  - Pytesseract 0.3.10 - Python wrapper for Tesseract
+- **Image Processing**: 
+  - PIL/Pillow 10.1.0 - Image manipulation
+  - NumPy 1.24.3 - Array processing
+- **Translation**: 
+  - Deep Translator 1.11.4 - Multi-language translation API
+- **Frontend**: 
+  - MediaDevices API - Camera access
+  - Fetch API - AJAX requests
 
 ## 📋 Prerequisites
 
